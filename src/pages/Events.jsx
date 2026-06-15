@@ -197,7 +197,16 @@ const Events = () => {
                 </div>
                 <div>
                   <label className="block text-sm font-medium text-slate-700 mb-1">Category</label>
-                  <input type="text" required className="w-full border rounded p-2" value={formData.category} onChange={e => setFormData({ ...formData, category: e.target.value })} />
+                  <select
+                    required
+                    className="w-full border rounded p-2 bg-white"
+                    value={formData.category}
+                    onChange={e => setFormData({ ...formData, category: e.target.value })}
+                  >
+                    <option value="">Select Category</option>
+                    <option value="Traditional Event">Traditional Event</option>
+                    <option value="Social Event">Social Event</option>
+                  </select>
                 </div>
                 <div>
                   <label className="block text-sm font-medium text-slate-700 mb-1">Theme</label>
